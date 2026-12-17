@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Parth Patil — Backend Software Engineer | Python, APIs, AI Integrations</title>
+  <meta name="description" content="Parth Patil is a backend software engineer from Pune, India. He builds Python services, REST APIs, RAG workflows and AI integrations — including VocaliZ and the langchain-sarvam package on PyPI." />
+  <meta name="theme-color" content="#06080c" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5 + icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+  <!-- Theme -->
+  <link href="assets/css/style.css" rel="stylesheet" />
+
+  <!-- Three.js import map -->
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.min.js"
+      }
+    }
+  </script>
+  <script type="module" src="assets/js/scene.js"></script>
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+
+<body>
+
+  <!-- Backdrop: three.js particle network + soft glow -->
+  <canvas id="bg" aria-hidden="true"></canvas>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- ===================== NAV ===================== -->
+  <nav id="mainNav" class="navbar navbar-expand-lg fixed-top nav-blur">
+    <div class="container">
+      <a class="navbar-brand brand" href="#home">
+        <span class="brand-mark">PP</span>
+        <span>parth<span class="text-dim">.dev</span></span>
+      </a>
+      <a class="btn btn-resume" href="assets/Parth_Patil_Resume.pdf" download="Parth_Patil_Resume.pdf">
+        <i class="bi bi-file-earmark-arrow-down" aria-hidden="true"></i> Resume
+      </a>
+    </div>
+  </nav>
+
+  <main>
+    <!-- ===================== HERO ===================== -->
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="hero-profiles reveal">
+          <a href="https://github.com/parth1609" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i> GitHub · parth1609</a>
+          <a href="https://www.linkedin.com/in/parth-patil-029790250/" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin" aria-hidden="true"></i> LinkedIn</a>
+          <a href="https://x.com/PatilPa70248397" target="_blank" rel="noopener noreferrer"><i class="bi bi-twitter-x" aria-hidden="true"></i> X / Twitter</a>
+          <a href="https://leetcode.com/u/parthgajananpatil/" target="_blank" rel="noopener noreferrer"><i class="bi bi-code-slash" aria-hidden="true"></i> LeetCode</a>
+          <a href="https://www.geeksforgeeks.org/profile/parthgajau2wd?tab=activity" target="_blank" rel="noopener noreferrer"><i class="bi bi-braces" aria-hidden="true"></i> GeeksforGeeks</a>
+        </div>
+        <div class="row align-items-center">
+          <div class="col-lg-8">
+            <div class="pill reveal"><span class="dot"></span> Open to backend &amp; AI engineering roles</div>
+            <h1 class="hero-title reveal">
+              Backends that <span class="grad">think.</span><br />
+              APIs that <span class="grad-2">answer.</span>
+            </h1>
+            <p class="hero-lead reveal">
+              I am <strong>Parth Patil</strong>, a backend software engineer from Pune, India.
+              I build Python services, REST APIs, RAG workflows and AI integrations.
+              I created the LangChain integration for Sarvam AI, and I designed the backend
+              for an AI voice assistant that answers real calls.
+            </p>
+            <div class="d-flex flex-wrap gap-2 reveal">
+              <a class="btn btn-accent" href="#work">
+                <i class="bi bi-grid-1x2" aria-hidden="true"></i> View my work
+              </a>
+              <a class="btn btn-ghost" href="assets/Parth_Patil_Resume.pdf" download="Parth_Patil_Resume.pdf">
+                <i class="bi bi-file-earmark-arrow-down" aria-hidden="true"></i> Download resume
+              </a>
+              <a class="btn btn-ghost" href="#play">
+                <i class="bi bi-joystick" aria-hidden="true"></i> Play the game
+              </a>
+            </div>
+            <div class="hero-meta reveal">
+              <span>Python</span><span>FastAPI</span><span>LangGraph</span><span>RAG</span>
+              <span>Pinecone</span><span>PostgreSQL</span><span>Docker</span><span>Pytest</span>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="hero-side reveal">
+              <div class="row-item"><span class="k">Based in</span>Pune, Maharashtra, India</div>
+              <div class="row-item"><span class="k">B.E. Computer Science</span>SPPU · 2022 – 2026</div>
+              <div class="row-item"><span class="k">Published</span>IRJAEH Vol. 4, Issue 5 · May 2026</div>
+              <div class="row-item"><span class="k">Email</span><a href="mailto:parth24.work@gmail.com" style="color: var(--accent)">parth24.work@gmail.com</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== STATS ===================== -->
+    <section class="section-tight">
+      <div class="container">
+        <div class="stats reveal">
+          <div class="stat"><b>10,000+</b><span>shlokas structured into a dataset</span></div>
+          <div class="stat"><b>80%</b><span>statement verification accuracy</span></div>
+          <div class="stat"><b>seconds → ms</b><span>translation latency after Sarvam AI</span></div>
+          <div class="stat"><b>PyPI</b><span>langchain-sarvam, co-maintained</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== WORK (React) ===================== -->
+    <section id="work" class="section">
+      <div class="container">
+        <div class="reveal">
+          <span class="eyebrow">Selected work</span>
+          <h2>Things I have built end to end.</h2>
+          <p class="section-sub">
+            Real repositories, real backends and honest results. Filter the list to see the
+            area you care about most.
+          </p>
+        </div>
+        <div id="work-root" class="mt-2"></div>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="reveal">
+          <span class="eyebrow">About</span>
+          <h2>Backend depth. Product sense.</h2>
+        </div>
+
+        <div class="row g-4 g-lg-5 mt-3">
+          <div class="col-lg-7">
+            <div class="about-text reveal">
+              <p>
+                I am a backend-focused software engineer with hands-on work in
+                <strong>Python services, REST APIs, RAG workflows and AI integrations</strong>.
+                I like to understand how a system fits together before I write code.
+              </p>
+              <p>
+                I independently created the LangChain integration for Sarvam AI and now co-maintain
+                it with their DevRel team. I designed the backend architecture for
+                <strong>VocaliZ</strong>, an AI voice assistant for customer care. That work became a
+                research paper in IRJAEH. My day-to-day is async processing, vector retrieval,
+                third-party API integrations, NLP pipelines and backend debugging.
+              </p>
+              <p>
+                I enjoy investigating hard problems and turning requirements into software that
+                works. I am currently learning Rust to go deeper into performance-sensitive code.
+              </p>
+            </div>
+
+            <div class="reveal">
+              <span class="eyebrow mt-4">Experience &amp; education</span>
+              <ul class="timeline">
+                <li>
+                  <span class="when">Open source</span>
+                  <div class="what">langchain-sarvam — Original Creator &amp; Co-maintainer</div>
+                  <div class="where">
+                    Created the Sarvam AI integration for LangChain. Sarvam AI adopted it, published
+                    it on PyPI, and co-maintains it with me. Stack: Python, LangChain, Sarvam AI, Pytest.
+                  </div>
+                </li>
+                <li>
+                  <span class="when">Internship · 2 months</span>
+                  <div class="what">Truemirror Solution — Junior Full Stack Intern</div>
+                  <div class="where">
+                    Nashik Road, Maharashtra. Full-stack development and database work with
+                    PostgreSQL, Python backends and React.
+                  </div>
+                </li>
+                <li>
+                  <span class="when">May 2026 · Publication</span>
+                  <div class="what">AI-Based Voice Assistants for Automated Customer Care Systems</div>
+                  <div class="where">
+                    IRJAEH, Vol. 4, Issue 5, pp. 3377–3382. Contributed backend development and
+                    research work.
+                  </div>
+                </li>
+                <li>
+                  <span class="when">2022 – 2026</span>
+                  <div class="what">Savitribai Phule Pune University — B.E. Computer Science</div>
+                  <div class="where">Maharashtra, India · CGPA 7.12 / 10</div>
+                </li>
+              </ul>
+
+              <div class="pub-card">
+                <div class="card-icon"><i class="bi bi-journal-text" aria-hidden="true"></i></div>
+                <div>
+                  <h4>Research paper · IRJAEH</h4>
+                  <p>“AI-Based Voice Assistants for Automated Customer Care Systems”, Vol. 4, Issue 5, May 2026.</p>
+                  <a href="https://doi.org/10.47392/IRJAEH.2026.0435" target="_blank" rel="noopener noreferrer">
+                    doi.org/10.47392/IRJAEH.2026.0435 <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="side-panel glass reveal">
+              <span class="eyebrow" style="margin-bottom: 1.2rem">Technical skills</span>
+
+              <div class="skill-group">
+                <h4>Languages</h4>
+                <div class="chips">
+                  <span class="chip">Python</span><span class="chip">SQL</span>
+                  <span class="chip">JavaScript</span><span class="chip">Rust (learning)</span>
+                </div>
+              </div>
+              <div class="skill-group">
+                <h4>Backend</h4>
+                <div class="chips">
+                  <span class="chip">FastAPI</span><span class="chip">REST APIs</span>
+                  <span class="chip">LangChain</span><span class="chip">LangGraph</span>
+                  <span class="chip">RAG</span><span class="chip">Async processing</span>
+                </div>
+              </div>
+              <div class="skill-group">
+                <h4>Databases &amp; retrieval</h4>
+                <div class="chips">
+                  <span class="chip">PostgreSQL</span><span class="chip">MySQL</span>
+                  <span class="chip">Pinecone</span><span class="chip">Neo4j</span>
+                </div>
+              </div>
+              <div class="skill-group">
+                <h4>AI &amp; machine learning</h4>
+                <div class="chips">
+                  <span class="chip">Hugging Face</span><span class="chip">NLP</span>
+                  <span class="chip">Embeddings</span><span class="chip">Vector retrieval</span>
+                  <span class="chip">Fine-tuning</span><span class="chip">NumPy</span><span class="chip">Pandas</span>
+                </div>
+              </div>
+              <div class="skill-group">
+                <h4>Tools</h4>
+                <div class="chips">
+                  <span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Docker</span>
+                  <span class="chip">Pytest</span><span class="chip">VS Code</span><span class="chip">Jupyter</span>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PLAY (React game) ===================== -->
+    <section id="play" class="section">
+      <div class="container">
+        <div class="row align-items-end mb-4 g-3">
+          <div class="col-lg-8 reveal">
+            <span class="eyebrow">Take a short break</span>
+            <h2>Play <span class="grad">Token Runner</span>. Unlock the recruiter kit.</h2>
+            <p class="section-sub">
+              A tiny Mario-style runner about my daily work. Help PP-Bot jump over server pipes,
+              stomp the bugs and collect 10 gold tokens. You get 3 lives. Win, and the reward is
+              yours: the resume and my email, ready to use.
+            </p>
+          </div>
+          <div class="col-lg-4">
+            <div class="reveal d-flex flex-column align-items-lg-end gap-2">
+              <a class="btn btn-ghost" href="assets/Parth_Patil_Resume.pdf" download="Parth_Patil_Resume.pdf">
+                <i class="bi bi-file-earmark-arrow-down" aria-hidden="true"></i> Skip the game, take the resume
+              </a>
+              <span class="muted" style="font-family: var(--mono); font-size: 11.5px">No sign-up. No email needed.</span>
+            </div>
+          </div>
+        </div>
+        <div id="game-root" class="reveal"></div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact reveal">
+          <span class="eyebrow">Get in touch</span>
+          <h2>Need a backend that holds up under real traffic and real questions?</h2>
+          <p>
+            I am open to backend and AI engineering roles and internships. Send a message and
+            tell me what you are building.
+          </p>
+          <div class="d-flex flex-wrap gap-2 justify-content-center mt-4">
+            <a class="btn btn-accent" href="mailto:parth24.work@gmail.com">
+              <i class="bi bi-envelope" aria-hidden="true"></i> parth24.work@gmail.com
+            </a>
+            <a class="btn btn-ghost" href="assets/Parth_Patil_Resume.pdf" download="Parth_Patil_Resume.pdf">
+              <i class="bi bi-file-earmark-arrow-down" aria-hidden="true"></i> Download resume
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <div class="container d-flex flex-wrap justify-content-between gap-2">
+      <span>© <span id="year">2026</span> Parth Patil · Built with HTML, CSS, Bootstrap, Three.js and a little React.</span>
+      <span>Pune, India · UTC+5:30</span>
+    </div>
+  </footer>
+
+  <!-- Bootstrap bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+  <!-- Minimal React -->
+  <script crossorigin src="https://unpkg.com/react@18.3.1/umd/react.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js"></script>
+
+  <!-- App -->
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
